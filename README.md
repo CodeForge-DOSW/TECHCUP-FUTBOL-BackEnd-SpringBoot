@@ -4,14 +4,8 @@
 
 Backend del proyecto TechCup Fútbol: API REST para la gestión de torneos de fútbol, equipos, jugadores, partidos y usuarios, con autenticación JWT.
 
-## Autores
-
-JUAN SEBASTIÁN GUAYAZÁN CLAVIJO, BRAYAN LOAIZA, JUAN CRUZ, JUAN JOSÉ LAVERDE y JUAN MANUEL VILLEGAS
-Desarrollo y Operaciones Software (ISIS DOSW-301)
-Decanatura Ingeniería de Sistemas
-Ingeniería de Sistemas
-Escuela Colombiana de Ingeniería Julio Garavito
-2026-1
+> [!NOTE]
+> Hace parte de **TechCup Fútbol**. La descripción general, la arquitectura y los autores están en el [perfil de la organización](https://github.com/CodeForge-DOSW).
 
 ## Estructura del proyecto
 
